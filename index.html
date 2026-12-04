@@ -1,27 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sample HTML, CSS & JS Page</title>
-  <!-- Link to external CSS file -->
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Webpage</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="navbar">
+    <div class="logo">MySite</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
 
-  <main class="card">
-    <h1>Welcome!</h1>
-    <p>This page combines HTML structure, CSS styling, and JavaScript interactivity.</p>
+  <main>
+    <section class="hero">
+      <h1>Welcome to My Sample Webpage</h1>
+      <p>A clean, responsive starter template built with HTML, CSS, and JavaScript.</p>
+      <button id="cta-btn" class="primary-btn">Click for a Greeting</button>
+      <p id="greeting-output" class="greeting"></p>
+    </section>
 
-    <div class="counter-box">
-      <p>Button clicks: <strong id="count">0</strong></p>
-      <button id="clickBtn">Click Me</button>
-    </div>
+    <section id="features" class="cards">
+      <article class="card">
+        <h3>Fast</h3>
+        <p>Zero dependencies or frameworks—just pure, lightweight web standards.</p>
+      </article>
+      <article class="card">
+        <h3>Responsive</h3>
+        <p>Adapts smoothly to desktop monitors, tablets, and mobile screens.</p>
+      </article>
+      <article class="card">
+        <h3>Interactive</h3>
+        <p>Includes theme switching and form validation powered by JavaScript.</p>
+      </article>
+    </section>
 
-    <button id="themeBtn" class="secondary">Toggle Dark Mode</button>
+    <section id="contact" class="contact">
+      <h2>Get in Touch</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="primary-btn">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
   </main>
 
-  <!-- Link to external JavaScript file -->
+  <footer>
+    <p>&copy; 2026 MySite. All rights reserved.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
